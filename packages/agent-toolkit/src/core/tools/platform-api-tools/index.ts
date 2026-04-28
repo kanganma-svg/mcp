@@ -64,6 +64,7 @@ import { GetAssetsTool } from './get-assets-tool/get-assets-tool';
 import { UserContextTool } from './user-context-tool/user-context-tool';
 import { GetNotetakerMeetingsTool } from './get-notetaker-meetings-tool/get-notetaker-meetings-tool';
 import { UndoActionTool } from './undo-action-tool/undo-action-tool';
+import { HistoricalTrackingTool } from './historical-tracking/historical-tracking-tool';
 import { LinkBoardItemsWorkflowTool } from './link-board-items-workflow-tool/link-board-items-workflow-tool';
 
 export const allGraphqlApiTools: BaseMondayApiToolConstructor[] = [
@@ -134,6 +135,8 @@ export const allGraphqlApiTools: BaseMondayApiToolConstructor[] = [
   OptOutSchemaColumnTool,
   OptInSchemaColumnTool,
   DeleteSchemaColumnsTool,
+  // Historical Tracking Tools
+  HistoricalTrackingTool,
 ];
 
 export * from './all-monday-api-tool';
@@ -202,5 +205,7 @@ export * from './link-board-items-workflow-tool/link-board-items-workflow-tool';
 export * from './get-notetaker-meetings-tool/get-notetaker-meetings-tool';
 // Dashboard Tools
 export * from './dashboard-tools';
+// Historical Tracking Tools
+export * from './historical-tracking/historical-tracking-tool';
 // Monday Dev Tools
 export * from '../monday-dev-tools';
